@@ -21,6 +21,7 @@
   const toastEl = document.getElementById("toast");
 
   let heroTimer = null;
+  let nextPreloadTimer = null;
   let clockTimer = null;
   let toastTimer = null;
   let megaCloseTimer = null;
@@ -48,6 +49,10 @@
     if (heroTimer) {
       clearInterval(heroTimer);
       heroTimer = null;
+    }
+    if (nextPreloadTimer) {
+      clearTimeout(nextPreloadTimer);
+      nextPreloadTimer = null;
     }
     if (clockTimer) {
       clearInterval(clockTimer);
@@ -453,7 +458,7 @@
 
     const slidesHtml = DATA.heroSlides
       .map((s, idx) => {
-        const srcset = `${s.mobileUrl || s.url} 800w, ${s.url} 1400w`;
+        const srcset = `${s.mobileUrl || s.url} 600w, ${s.url} 960w`;
         if (idx === 0) {
           return `
       <div class="hero-slide active" data-slide="0">
@@ -1597,26 +1602,25 @@
       }
     }
 
-    function hydrateAllDeferredSlides() {
-      slides.forEach((_, idx) => hydrateSlide(idx));
-    }
-
-    // Defer downloading slides 2–5 until after initial paint is idle
-    if ("requestIdleCallback" in window) {
-      requestIdleCallback(hydrateAllDeferredSlides, { timeout: 2200 });
-    } else {
-      setTimeout(hydrateAllDeferredSlides, 1200);
+    // Just-in-time preload: only fetch the SINGLE next slide ~2s before auto-rotate
+    function scheduleNextSlidePreload() {
+      clearTimeout(nextPreloadTimer);
+      nextPreloadTimer = setTimeout(() => {
+        hydrateSlide((current + 1) % slides.length);
+      }, 4500);
     }
 
     function goTo(index) {
-      hydrateSlide((index + slides.length) % slides.length);
+      const target = (index + slides.length) % slides.length;
+      hydrateSlide(target);
       slides[current].classList.remove("active");
-      current = (index + slides.length) % slides.length;
+      current = target;
       slides[current].classList.add("active");
       syncProgressTabs(current);
       if (counterEl) counterEl.textContent = `0${current + 1} / 0${slides.length}`;
       if (labelEl && DATA.heroSlides[current]) labelEl.textContent = DATA.heroSlides[current].label;
       if (captionEl && DATA.heroSlides[current]) captionEl.textContent = DATA.heroSlides[current].caption;
+      scheduleNextSlidePreload();
     }
 
     function startAuto() {
@@ -1629,6 +1633,7 @@
     dots.forEach((dot) => dot.addEventListener("click", () => { goTo(Number(dot.dataset.dot)); startAuto(); }));
 
     syncProgressTabs(0);
+    scheduleNextSlidePreload();
     startAuto();
   }
 

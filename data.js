@@ -50,36 +50,36 @@ window.AM_DATA = {
 
   heroSlides: [
     {
-      url: "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1400&h=900&q=72",
-      mobileUrl: "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&h=500&q=70",
+      url: "https://images.unsplash.com/photo-1509391366360-2e959784a276?fm=webp&fit=crop&w=960&h=640&q=58",
+      mobileUrl: "https://images.unsplash.com/photo-1509391366360-2e959784a276?fm=webp&fit=crop&w=600&h=380&q=55",
       alt: "Rows of photovoltaic solar panels stretching across a large-scale Indian solar power farm under a clear sky.",
       label: "Renewable Energy",
       caption: "Utility-Scale Solar · India"
     },
     {
-      url: "https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?auto=format&fit=crop&w=1400&h=900&q=72",
-      mobileUrl: "https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?auto=format&fit=crop&w=800&h=500&q=70",
+      url: "https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?fm=webp&fit=crop&w=960&h=640&q=58",
+      mobileUrl: "https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?fm=webp&fit=crop&w=600&h=380&q=55",
       alt: "White wind turbines rising over green hills at an Indian onshore wind energy installation.",
       label: "Energy Transition",
       caption: "Onshore Wind Power · India"
     },
     {
-      url: "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=1400&h=900&q=72",
-      mobileUrl: "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=800&h=500&q=70",
+      url: "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?fm=webp&fit=crop&w=960&h=640&q=58",
+      mobileUrl: "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?fm=webp&fit=crop&w=600&h=380&q=55",
       alt: "Gateway of India and Mumbai waterfront skyline at dusk.",
       label: "India Nexus",
       caption: "Mumbai Financial Corridor"
     },
     {
-      url: "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=1400&h=900&q=72",
-      mobileUrl: "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=800&h=500&q=70",
+      url: "https://images.unsplash.com/photo-1542296332-2e4473faf563?fm=webp&fit=crop&w=960&h=640&q=58",
+      mobileUrl: "https://images.unsplash.com/photo-1542296332-2e4473faf563?fm=webp&fit=crop&w=600&h=380&q=55",
       alt: "Modern aviation and airport infrastructure supporting regional connectivity.",
       label: "Infrastructure",
       caption: "Transport & Aviation Infrastructure"
     },
     {
-      url: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1400&h=900&q=72",
-      mobileUrl: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=800&h=500&q=70",
+      url: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?fm=webp&fit=crop&w=960&h=640&q=58",
+      mobileUrl: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?fm=webp&fit=crop&w=600&h=380&q=55",
       alt: "High-voltage electricity transmission pylons and power lines carrying energy across the landscape at sunset.",
       label: "Grid & Power",
       caption: "Transmission Infrastructure"
@@ -106,8 +106,8 @@ window.AM_DATA = {
   ],
 
   lowerBackgrounds: {
-    whyIndia: "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1600&h=900&q=70",
-    cta: "https://images.unsplash.com/photo-1519999482648-25049ddd37b1?auto=format&fit=crop&w=1600&h=900&q=70"
+    whyIndia: "https://images.unsplash.com/photo-1466611653911-95081537e5b7?fm=webp&fit=crop&w=960&h=540&q=48",
+    cta: "https://images.unsplash.com/photo-1519999482648-25049ddd37b1?fm=webp&fit=crop&w=960&h=540&q=48"
   },
 
   expertise: [
@@ -118,7 +118,7 @@ window.AM_DATA = {
       menuDesc: "Structuring and arranging senior debt for energy & infrastructure",
       cardDesc: "Structuring and arranging debt financing for energy and infrastructure assets across India and global markets.",
       icon: "coins",
-      image: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=60",
+      image: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?fm=webp&fit=crop&w=520&q=48",
       lead: "Structuring, arranging, and executing debt financing for energy and infrastructure projects across India and global markets.",
       intro: "In India's complex, multi-stakeholder financing environment, the quality of your debt advisor determines whether a project reaches financial close — or remains on paper. Acharya Mandeville Group brings two decades of senior debt experience across multilateral institutions, commercial banks, ECAs, and India's domestic lender landscape.",
       ctaPhrase: "a Debt Advisory",
@@ -144,7 +144,7 @@ window.AM_DATA = {
       menuDesc: "From bankability to financial close",
       cardDesc: "End-to-end project finance advisory from bankability assessment to financial close.",
       icon: "building2",
-      image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=60",
+      image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?fm=webp&fit=crop&w=520&q=48",
       lead: "End-to-end project finance advisory — from bankability assessment to financial close — for energy and infrastructure developers.",
       intro: "Project finance is the backbone of large-scale energy and infrastructure development. Acharya Mandeville Group's partners have structured and closed billions of dollars in project financings across India, Europe, and the Americas — bringing that institutional depth to every mandate.",
       ctaPhrase: "a Project Finance",
@@ -170,7 +170,7 @@ window.AM_DATA = {
       menuDesc: "End-to-end entry strategy for international companies",
       cardDesc: "Strategic advisory for international companies entering India's energy and infrastructure sector.",
       icon: "earth",
-      image: "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=900&q=60",
+      image: "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?fm=webp&fit=crop&w=520&q=48",
       lead: "Strategic advisory for international energy companies and investors entering India's dynamic and rapidly growing market.",
       intro: "India's energy and infrastructure market is the world's most attractive long-term investment opportunity — but it is also one of its most complex. Regulatory frameworks, land acquisition, state-level dynamics, partner selection, and political economy require an advisor who is not only globally experienced but genuinely India-rooted.",
       ctaPhrase: "an India Market Entry",
@@ -196,7 +196,7 @@ window.AM_DATA = {
       menuDesc: "Accessing global capital for Indian developers",
       cardDesc: "Connecting Indian developers with global institutional capital, DFIs, and debt markets.",
       icon: "trendingUp",
-      image: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=60",
+      image: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?fm=webp&fit=crop&w=520&q=48",
       lead: "Connecting Indian energy and infrastructure developers with global institutional capital, DFIs, and international debt markets.",
       intro: "India's infrastructure ambition requires capital at a scale that domestic markets alone cannot provide. Acharya Mandeville Group's global relationships — built over decades at leading international financial institutions — give Indian developers direct access to the institutional investors, sovereign wealth funds, and development finance institutions that can write the large cheques India's infrastructure needs.",
       ctaPhrase: "a Capital Mobilisation",
@@ -221,7 +221,7 @@ window.AM_DATA = {
       menuDesc: "Solar, Wind, Green Hydrogen, CCUS, RNG",
       cardDesc: "Advisory across solar, wind, green hydrogen, CCUS, and renewable natural gas.",
       icon: "leaf",
-      image: "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=900&q=60",
+      image: "https://images.unsplash.com/photo-1466611653911-95081537e5b7?fm=webp&fit=crop&w=520&q=48",
       lead: "Advisory at the frontier of the global energy transition — from renewables to green hydrogen, CCUS, and emerging clean technologies.",
       intro: "The energy transition is the investment opportunity of the century. Acharya Mandeville Group's partners have been at the forefront of financing renewable energy, carbon capture, and clean fuel projects across three continents — bringing that expertise to India's rapidly evolving energy transition landscape.",
       ctaPhrase: "an Energy Transition",
@@ -247,7 +247,7 @@ window.AM_DATA = {
       menuDesc: "Airports, roads, ports, and urban infrastructure",
       cardDesc: "Financing solutions for airports, roads, ports, and urban infrastructure.",
       icon: "landmark",
-      image: "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=900&q=60",
+      image: "https://images.unsplash.com/photo-1542296332-2e4473faf563?fm=webp&fit=crop&w=520&q=48",
       lead: "Financing India's physical infrastructure — airports, roads, ports, power, and urban development — for a growing nation.",
       intro: "India's National Infrastructure Pipeline envisions USD 1.4 trillion in investment by 2030. Translating this pipeline into bankable, financeable projects requires advisors who understand both the infrastructure sector and the capital markets that fund it. Acharya Mandeville Group's team has done exactly this — across airports, highways, ports, and urban infrastructure — globally.",
       ctaPhrase: "an Infrastructure Finance",
@@ -272,7 +272,7 @@ window.AM_DATA = {
       menuDesc: "Sourcing physical commodities for Indian & international markets",
       cardDesc: "Cross-border origination and sourcing of physical commodities connecting suppliers and buyers across Indian and international markets.",
       icon: "layers",
-      image: "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=1400&h=700&q=70",
+      image: "https://images.unsplash.com/photo-1542296332-2e4473faf563?fm=webp&fit=crop&w=840&h=360&q=48",
       lead: "Origination, counterparty alignment, and structured sourcing of physical commodities for Indian and international markets.",
       intro: "Led jointly by Abhishek Acharya and Paul Mandeville, Acharya Mandeville Group's physical commodities practice bridges reliable international suppliers with industrial, energy, and infrastructure buyers across India and global trade corridors — grounded in commercial discipline, logistics awareness, and structured counterparty diligence.",
       ctaPhrase: "a Physical Commodities",

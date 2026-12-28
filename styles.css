@@ -422,8 +422,8 @@ ul { list-style: none; }
 .site-header.mega-open .header-shell,
 .site-header.solid .header-shell {
   background: var(--header-glass);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   border-bottom-color: var(--border);
   box-shadow: 0 12px 34px -22px rgba(0, 0, 0, 0.55);
 }
