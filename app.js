@@ -238,6 +238,8 @@
   function renderCtaBand() {
     return `
       <section class="cta-band">
+        <img src="${DATA.lowerBackgrounds.cta}" alt="" class="section-bg-photo" loading="lazy" decoding="async" />
+        <div class="section-bg-overlay"></div>
         <div class="container reveal">
           <span class="eyebrow">BEGIN A CONVERSATION</span>
           <h2>Ready to Explore an Energy or Infrastructure Opportunity in India?</h2>
@@ -274,7 +276,7 @@
     `;
   }
 
-  function renderPageHero(eyebrow, title, lead, breadcrumbs = null) {
+  function renderPageHero(eyebrow, title, lead, breadcrumbs = null, bgImage = "assets/bg-finance.jpg") {
     const bcHtml = breadcrumbs
       ? `<nav class="breadcrumbs" aria-label="Breadcrumb">${breadcrumbs
           .map((b, i) =>
@@ -287,6 +289,8 @@
 
     return `
       <section class="page-hero">
+        <img src="${bgImage}" alt="" class="page-hero-bg" loading="eager" decoding="async" />
+        <div class="page-hero-overlay" aria-hidden="true"></div>
         <div class="container">
           ${bcHtml}
           ${eyebrow ? `<span class="eyebrow">${escapeHtml(eyebrow)}</span>` : ""}
@@ -458,16 +462,15 @@
 
     const slidesHtml = DATA.heroSlides
       .map((s, idx) => {
-        const srcset = `${s.mobileUrl || s.url} 600w, ${s.url} 960w`;
         if (idx === 0) {
           return `
       <div class="hero-slide active" data-slide="0">
-        <img src="${s.url}" srcset="${srcset}" sizes="(max-width: 1023px) 92vw, 42vw" alt="${escapeHtml(s.alt)}" loading="eager" fetchpriority="high" decoding="async" />
+        <img src="${s.url}" alt="${escapeHtml(s.alt)}" loading="eager" fetchpriority="high" decoding="async" />
       </div>`;
         }
         return `
       <div class="hero-slide" data-slide="${idx}">
-        <img data-src="${s.url}" data-srcset="${srcset}" sizes="(max-width: 1023px) 92vw, 42vw" alt="${escapeHtml(s.alt)}" decoding="async" />
+        <img data-src="${s.url}" alt="${escapeHtml(s.alt)}" decoding="async" />
       </div>`;
       })
       .join("");
@@ -547,6 +550,7 @@
       <div class="page-view">
         <!-- Split-Editorial Hero -->
         <section class="hero" aria-roledescription="carousel" aria-label="Acharya Mandeville Group highlights">
+          <img src="assets/bg-energy.jpg" alt="" class="hero-ambient-bg" aria-hidden="true" decoding="async" />
           <div class="hero-grid-bg" aria-hidden="true"></div>
           <div class="container">
             <div class="hero-layout">
@@ -757,7 +761,9 @@
         ${renderPageHero(
           "ABOUT US",
           "About Acharya Mandeville Group",
-          "Built at the intersection of global finance and India's energy future — by practitioners who have spent careers doing exactly this."
+          "Built at the intersection of global finance and India's energy future — by practitioners who have spent careers doing exactly this.",
+          null,
+          "assets/bg-boardroom.jpg"
         )}
 
         <section class="sec-base">
@@ -853,7 +859,9 @@
         ${renderPageHero(
           "OUR EXPERTISE",
           "Advisory Across the Full Energy & Infrastructure Lifecycle",
-          "From bankability to financial close, and from market entry to capital mobilisation — deep, specialised advisory capability."
+          "From bankability to financial close, and from market entry to capital mobilisation — deep, specialised advisory capability.",
+          null,
+          "assets/bg-finance.jpg"
         )}
 
         <section class="sec-base">
@@ -898,7 +906,8 @@
             { label: "Home", href: "#/" },
             { label: "Expertise", href: "#/expertise" },
             { label: item.title, href: `#/expertise/${item.slug}` }
-          ]
+          ],
+          item.image
         )}
 
         <section class="sec-base">
@@ -993,7 +1002,9 @@
         ${renderPageHero(
           "SECTORS",
           "Sectors We Serve",
-          "Acharya Mandeville Group operates across the full spectrum of India's energy and infrastructure sectors."
+          "Acharya Mandeville Group operates across the full spectrum of India's energy and infrastructure sectors.",
+          null,
+          "assets/bg-infrastructure.jpg"
         )}
 
         <section class="sec-base">
@@ -1036,7 +1047,9 @@
         ${renderPageHero(
           "INDIA MARKET OVERVIEW",
           "India: The World's Defining Energy & Infrastructure Investment Opportunity",
-          "Policy momentum, capital scale, and long-term structural demand shaping India's energy transition through 2030 and beyond."
+          "Policy momentum, capital scale, and long-term structural demand shaping India's energy transition through 2030 and beyond.",
+          null,
+          "assets/bg-mumbai.jpg"
         )}
 
         <section class="sec-alt" style="padding: 48px 0;">
@@ -1175,7 +1188,9 @@
         ${renderPageHero(
           "OUR TEAM",
           "Leadership & Advisory Partners",
-          "Senior professionals with careers built at the world's leading financial institutions — focused on India's energy, infrastructure, and commodities opportunity."
+          "Senior professionals with careers built at the world's leading financial institutions — focused on India's energy, infrastructure, and commodities opportunity.",
+          null,
+          "assets/bg-boardroom.jpg"
         )}
 
         <section class="sec-base">
@@ -1215,7 +1230,9 @@
         ${renderPageHero(
           "INSIGHTS",
           "Insights & Perspectives",
-          "Analysis and commentary across energy transition, project finance, debt advisory, and India's regulatory landscape."
+          "Analysis and commentary across energy transition, project finance, debt advisory, and India's regulatory landscape.",
+          null,
+          "assets/bg-energy.jpg"
         )}
 
         <section class="sec-base">
@@ -1257,7 +1274,9 @@
         ${renderPageHero(
           "EVENTS",
           "Events & Speaking Engagements",
-          "Conferences, roundtables, and industry forums featuring Acharya Mandeville Group."
+          "Conferences, roundtables, and industry forums featuring Acharya Mandeville Group.",
+          null,
+          "assets/bg-boardroom.jpg"
         )}
 
         <section class="sec-base">
@@ -1294,7 +1313,9 @@
         ${renderPageHero(
           "MEDIA & PRESS",
           "Media & Press",
-          "Press coverage, brand resources, and media enquiries for Acharya Mandeville Group LLP."
+          "Press coverage, brand resources, and media enquiries for Acharya Mandeville Group LLP.",
+          null,
+          "assets/bg-boardroom.jpg"
         )}
 
         <section class="sec-base">
@@ -1343,7 +1364,9 @@
         ${renderPageHero(
           "CONTACT",
           "Let's Discuss Your Mandate",
-          "Reach our Mumbai advisory team to discuss debt advisory, project finance, India market entry, capital mobilisation, or physical commodities sourcing."
+          "Reach our Mumbai advisory team to discuss debt advisory, project finance, India market entry, capital mobilisation, or physical commodities sourcing.",
+          null,
+          "assets/bg-mumbai.jpg"
         )}
 
         <section class="sec-base">
@@ -1529,7 +1552,7 @@
     document.title = "Privacy Policy | Acharya Mandeville Group";
     return `
       <div class="page-view">
-        ${renderPageHero("PRIVACY POLICY", "Privacy Policy", "Acharya Mandeville Group LLP is committed to protecting personal data in compliance with the Digital Personal Data Protection (DPDP) Act, 2023.")}
+        ${renderPageHero("PRIVACY POLICY", "Privacy Policy", "Acharya Mandeville Group LLP is committed to protecting personal data in compliance with the Digital Personal Data Protection (DPDP) Act, 2023.", null, "assets/bg-finance.jpg")}
         <section class="sec-base">
           <div class="container prose">
             <section><h2>Data We Collect</h2><p>When you submit an enquiry, subscribe to insights, or communicate with Acharya Mandeville Group, we may collect your name, organisation, designation, email address, phone number, project description, and contact preferences.</p></section>
@@ -1557,7 +1580,7 @@
     document.title = "Legal Disclaimer | Acharya Mandeville Group";
     return `
       <div class="page-view">
-        ${renderPageHero("LEGAL", "Legal Disclaimer", "Regulatory status and important notices for visitors to amgroup.world.")}
+        ${renderPageHero("LEGAL", "Legal Disclaimer", "Regulatory status and important notices for visitors to amgroup.world.", null, "assets/bg-finance.jpg")}
         <section class="sec-base">
           <div class="container prose">
             <section><h2>Entity Registration</h2><p>Acharya Mandeville Group LLP is registered under the Limited Liability Partnership Act, 2008, with LLPIN: ACZ-0003 under the Registrar of Companies (ROC), Mumbai.</p></section>
@@ -1595,10 +1618,8 @@
     function hydrateSlide(index) {
       const img = slides[index] && slides[index].querySelector("img[data-src]");
       if (img) {
-        img.srcset = img.dataset.srcset;
         img.src = img.dataset.src;
         img.removeAttribute("data-src");
-        img.removeAttribute("data-srcset");
       }
     }
 
